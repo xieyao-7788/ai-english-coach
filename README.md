@@ -1,16 +1,9 @@
 # AI English Speaking Coach 🎙️
 
-> 七牛云 × XEngineer 暑期实训营 · 第三批次 · 题目一：AI 英语口语陪练
+> 个人项目：AI 英语口语陪练
 
 一款 AI 英语口语陪练 Web 应用：在真实场景下进行语音对话训练，提供**发音评测、语法/表达纠错、地道度反馈**与**课后量化总结**，帮助用户系统性提升英语口语。
 
-## 📺 Demo 视频（完整功能演示，建议先看）
-
-👉 **https://www.bilibili.com/video/BV194E465EPR**
-
-> 视频完整讲解并演示了全部核心功能。在线体验部署在海外，**国内访问需科学上网**；若打不开网站，看本视频即可了解完整产品。
-
----
 
 🔗 **在线体验**：https://ai-english-coach-52pn.vercel.app （国内访问需科学上网）
 📖 **使用文档**：[docs/使用文档.md](docs/使用文档.md) · **功能文档**：[docs/功能文档.md](docs/功能文档.md)
@@ -188,4 +181,4 @@ ai-english-coach/
 
 ## 📜 License
 
-本项目为七牛云 × XEngineer 暑期实训营参赛作品，仅供学习交流。
+MIT License — 仅供学习交流。

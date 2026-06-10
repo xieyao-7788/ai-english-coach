@@ -2,7 +2,7 @@
 > Manager: Claude (Manager AI) | Updated: 2026-06-05
 
 ## Project Info
-- **Deadline**: 2026-06-07 23:59 (七牛云 × XEngineer 暑期实训营 第三批次)
+- **Deadline**: 2026-06-07 23:59
 - **Frontend**: Vercel (auto-deploy from main branch)
 - **Backend**: Railway (auto-deploy, root dir: backend)
 - **Repo**: GitHub (main branch)
