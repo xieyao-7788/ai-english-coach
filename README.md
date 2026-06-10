@@ -1,181 +1,83 @@
-# AI English Speaking Coach 🎙️
+# AI 英语口语陪练 🎙️
 
-> 个人项目：AI 英语口语陪练
+> 个人项目 · 用 AI 工具独立完成的产品
 
-一款 AI 英语口语陪练 Web 应用：在真实场景下进行语音对话训练，提供**发音评测、语法/表达纠错、地道度反馈**与**课后量化总结**，帮助用户系统性提升英语口语。
+一款 AI 英语口语陪练 Web 应用：在真实场景下与 AI 语音对话，获得**发音评测、实时纠错、表达地道度反馈**和**课后量化报告**，帮助用户系统性提升英语口语。
 
-
-🔗 **在线体验**：https://ai-english-coach-52pn.vercel.app （国内访问需科学上网）
+🔗 **在线体验**：https://ai-english-coach-52pn.vercel.app
 📖 **使用文档**：[docs/使用文档.md](docs/使用文档.md) · **功能文档**：[docs/功能文档.md](docs/功能文档.md)
+
+---
+
+## 💡 为什么做这个产品
+
+市面上英语口语 App 主要有两类：一类只做跟读打分（如流利说），一类只做 AI 文字聊天。**没有一个产品把"场景对话 + 实时纠错 + 发音评测 + 课后报告"串成完整学习闭环**。用户练完不知道哪里不好，更不知道怎么改进。
+
+这个项目的目标就是让用户**像跟真人外教上课一样**——在真实场景中开口说，每句话都能得到即时反馈，课后有量化报告告诉你怎么进步。
 
 ---
 
 ## ✨ 核心功能
 
 ### 🗣️ 对话与语音
-| 功能 | 说明 |
+
+| 功能 | 解决什么问题 |
 |---|---|
-| 多场景对话 | 日常（面试/点餐/会议/医院/电话/客服）+ 程序员面试（行为/项目/思维）；难度可选 |
-| 人格化面试官 | 😊 友好 / 🔥 严厉 / 😐 冷面 三种 AI 风格，给不同压力体验 |
-| 流式 AI 回复 | 回复逐字生成显示并朗读，首字延迟低、体验丝滑 |
-| 拟真音色 TTS | Azure 神经网络语音，自然带情感（失败自动回退浏览器 TTS） |
-| 苏格拉底式追问 | 对空洞/敷衍的回答连环追问，逼出具体细节 |
-| 自适应难度 | 按用户实时表现动态微调 AI 用词难度（最近发展区） |
-| 母语桥梁 | 可中英混合打字，不会的词用中文，AI 教你地道英文说法 |
-| 对话录音回放 | 回放自己每句录音 + 重听 AI 句子 |
+| 多场景对话 | 覆盖面试、点餐、会议、医院、电话、客服、程序员面试等真实场景，难度可选 |
+| 人格化面试官 | 友好/严厉/冷面三种 AI 风格，模拟不同面试压力 |
+| 苏格拉底式追问 | 用户敷衍回答时 AI 连环追问，逼出具体细节 |
+| 自适应难度 | 根据用户实时表现动态调整 AI 用词难度，始终在最近发展区 |
+| 母语桥梁 | 不会的词用中文说，AI 教你地道英文说法 |
+| 对话录音回放 | 回放自己的录音，对比 AI 发音找差距 |
 
 ### 📊 评测与反馈
-| 功能 | 说明 |
+
+| 功能 | 解决什么问题 |
 |---|---|
-| 发音三维度评测 | Accuracy / Fluency / Expression + 具体改进建议 |
-| 音素级评估 | 定位读错的**具体音素**（如 th→s、l/r 混淆） |
-| 影子跟读 Shadowing | 听标准 → 跟读 → Azure 逐词染色评分 |
-| 实时纠错 | 语法/词汇错误「原句 → 改后」对照与解释 |
-| 表达升级 + 风格标签 | 把生硬/中式表达改成地道说法；标注 Confident/Hesitant 等风格 |
-| 能力雷达图 + CEFR | 五维能力雷达 + 欧标等级评定（A1–C2） |
-| AI 学习教练 | 报告给个性化下一步（难度建议 + 重点突破） |
+| 发音三维度评测 | Accuracy/Fluency/Expression 三个维度分别打分，而非传统 App 只给一个总分——用户要知道具体哪里差 |
+| 音素级评估 | 精确到具体音素（如 th→s、l/r 混淆），而不只是"这个单词读得不对" |
+| 影子跟读 | 听标准音 → 跟读 → 逐词打分染色，形成模仿纠错闭环 |
+| 实时纠错 | 语法/词汇错误即时抓出，给出"原句→改后"对照和解释 |
+| 表达升级 | 把生硬或中式表达改地道，标注 Confident/Hesitant 等风格标签 |
+| 能力雷达图 + CEFR | 五维能力雷达 + 欧标等级评定（A1–C2），量化进步 |
 
 ### 🔁 学习闭环
-| 功能 | 说明 |
+
+| 功能 | 解决什么问题 |
 |---|---|
-| 记忆闭环 | 生词收藏 → AI 在后续对话中自然复现，巩固记忆 |
-| 生词本 | 收藏的生词 + 释义 + 点击发音 |
-| 成长仪表盘 | 练习次数 / 平均分 / 最高分 / 连续打卡 + 多维趋势曲线 |
-| 跨会话记忆 | 记住上次薄弱项，下次开场回顾并针对训练 |
-| 选词查义 / 选句翻译 | 选词看音标释义、选句看中文翻译，均可 🔊 朗读 |
-| 用户系统 | Clerk 登录、每日免费额度、Pro 会员（爱发电支付） |
+| 记忆闭环 | 收藏的生词，AI 在后续对话中自然复现——在真实语境中巩固记忆 |
+| 生词本 | 收藏生词 + 释义 + 点击听发音 |
+| 成长仪表盘 | 练习次数/平均分/最高分/连续打卡 + 趋势曲线，让进步可视化 |
+| 跨会话记忆 | AI 记住上次薄弱项，下次开场针对性回顾训练 |
+| 选词查义/选句翻译 | 对话中随时查词看翻译，不中断学习流 |
 
 ---
 
-## 🎯 发音评测评分逻辑（项目亮点）
+## 🎯 核心产品决策
 
-口语评测分三个维度，各自来源与含义不同：
+### 发音评测为什么是三个维度而不是一个总分？
 
-| 维度 | 来源 | 评分逻辑 |
+传统 App 只告诉你"得分 85 分"，用户完全不知道怎么改进。我拆分成了：
+
+| 维度 | 衡量什么 | 产品逻辑 |
 |---|---|---|
-| **Accuracy** | Azure Speech 发音评测 REST API | 对每个音素打分后按词汇总，反映「读得准不准」 |
-| **Fluency** | 后端根据录音时长计算 WPM（每分钟词数） | 110–170 WPM 为自然语速区间，过慢/过快酌情扣分 |
-| **Expression** | DeepSeek 大模型评判 | **核心是「地道度」而非「高级词汇」**——衡量是否像美国人日常的自然说法，并给出「把 X 改成 Y」式的具体建议 |
+| **Accuracy** 准确度 | 发音准不准 | 基于 Azure Speech 音素级评分汇总 |
+| **Fluency** 流畅度 | 语速是否自然 | 110–170 WPM 为自然区间，过慢/过快扣分 |
+| **Expression** 地道度 | 像不像母语者说话 | AI 评判，核心理念是**地道度而非高级词汇** |
 
-> 💡 设计理念：口语不同于作文，不以堆砌高级词汇为目标，而以**自然、地道、母语者常用的表达**为标准。
+> 设计理念：口语跟作文不同——堆砌高级词汇不等于说得好。地道、自然、母语者常用的表达才是目标。
 
----
+### 为什么做"苏格拉底式追问"？
 
-## 🛠 技术栈
-
-| 层 | 技术 |
-|---|---|
-| 前端 | Next.js 14 (App Router) + TypeScript + Tailwind CSS |
-| 认证 | Clerk |
-| 后端 | FastAPI + Python 3.11 + aiosqlite |
-| 数据库 | SQLite |
-| 对话 / 纠错 / 报告 / 翻译 / 表达评分 | DeepSeek API |
-| 语音转写（ASR）+ 发音评测 | Azure Speech Service（REST API） |
-| 语音合成（TTS） | 浏览器原生 speechSynthesis |
-| 实时通信 | WebSocket |
-| 支付 | 爱发电（afdian）Webhook |
-| 部署 | 前端 Vercel · 后端 Railway |
+实际练习中大量用户会说"I like traveling because it's fun"这种空洞回答然后等 AI 下一句。我设计了追问机制——AI 会对敷衍回答连环追问"为什么觉得 fun？"逼出具体细节，让用户真正开口思考和表达。
 
 ---
 
-## 🏗 架构概览
+## 🛠 开发方式
 
-```
-浏览器 (Next.js)
-  │  ① 麦克风录音 (MediaRecorder) → 转 WAV
-  │
-  ├─ WebSocket ──────────────► FastAPI ──► DeepSeek（对话生成 / 纠错）
-  │                                │
-  ├─ POST /api/pronunciation ─────┤
-  │   (音频)                       ├─► Azure STT（转写 + 发音评测）
-  │                                ├─► WPM 计算（流畅度）
-  │                                └─► DeepSeek（表达地道度评分）
-  │
-  ├─ GET /api/translate ──────────► DeepSeek（选句翻译）
-  │
-  └─ speechSynthesis（AI 回复 / 单词朗读）
-```
+本项目由 **Claude Code** 辅助完成开发。我作为产品负责人负责需求定义、功能规划和产品决策，AI 工具负责代码实现。
 
----
-
-## 🚀 本地运行
-
-### 环境要求
-- Python 3.11+
-- Node.js 18+
-- **Chrome 浏览器**（语音合成体验最佳）
-
-### 1. 后端
-
-```bash
-cd backend
-cp .env.example .env          # 填入密钥（见下方环境变量）
-pip install -r requirements.txt
-python -m uvicorn main:app --reload --port 8000
-```
-
-### 2. 前端
-
-```bash
-cd frontend
-cp .env.local.example .env.local
-npm install
-npm run dev
-```
-
-访问 **http://localhost:3000**
-
-### 环境变量
-
-**backend/.env**
-```
-DEEPSEEK_API_KEY=your_deepseek_api_key      # DeepSeek 大模型
-AZURE_SPEECH_KEY=your_azure_speech_key      # Azure 语音服务（发音评测）
-AZURE_SPEECH_REGION=eastus                  # Azure 区域
-CLERK_SECRET_KEY=your_clerk_secret_key      # Clerk 认证（可选）
-DATABASE_URL=./data/coach.db
-```
-
-**frontend/.env.local**
-```
-NEXT_PUBLIC_API_URL=http://localhost:8000
-NEXT_PUBLIC_WS_URL=ws://localhost:8000
-NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY=your_clerk_publishable_key
-NEXT_PUBLIC_AFDIAN_URL=https://ifdian.net/a/your_page   # Pro 升级链接（可选）
-```
-
-> ⚠️ **安全提示**：`.env` / `.env.local` 已在 `.gitignore` 中，**切勿将真实密钥提交到公开仓库**。仓库内仅保留 `.env.example` 占位模板。
-
----
-
-## 📁 项目结构
-
-```
-ai-english-coach/
-├── backend/
-│   ├── main.py                       # FastAPI 入口 + /api/translate
-│   ├── routers/
-│   │   ├── session.py                # 会话管理
-│   │   ├── ws.py                     # WebSocket 实时对话
-│   │   ├── pronunciation.py          # 发音评测 + 用户额度
-│   │   ├── report.py / history.py    # 报告 / 历史
-│   │   ├── assessment.py             # 能力测评
-│   │   └── afdian.py                 # 爱发电支付 Webhook
-│   ├── services/
-│   │   ├── llm_service.py            # DeepSeek 对话/纠错/报告
-│   │   └── pronunciation_service.py  # Azure 发音评测 + 三维度评分
-│   ├── models/db.py                  # SQLite
-│   └── utils/auth.py                 # Clerk 鉴权
-└── frontend/src/
-    ├── app/
-    │   ├── page.tsx                  # 首页场景选择
-    │   ├── practice/[scene]/         # 语音练习页（核心）
-    │   ├── report/[sessionId]/       # 课后报告
-    │   ├── history/                  # 历史进度
-    │   └── sde-interview/            # 程序员面试专项
-    └── components/
-        └── WordTooltip.tsx           # 选词查义 / 选句翻译 / 朗读
-```
+技术栈：Next.js + FastAPI + DeepSeek + Azure Speech Service · 部署于 Vercel + Railway
 
 ---
 
